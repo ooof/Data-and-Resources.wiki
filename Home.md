@@ -3,6 +3,9 @@
 ### 国家经济相关
 > 中国国家数据（国家统计局主办，数量丰富/更新度高）  [http://data.stats.gov.cn/](http://data.stats.gov.cn/)
 
+### 综合数据
+> 数据堂 [http://www.datatang.com/](http://www.datatang.com/)
+
 ### 地震相关：
 > 国家地震科学数据共享中心（国家地震台网中心）[http://data.earthquake.cn/](http://data.earthquake.cn/)
 
