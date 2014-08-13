@@ -5,6 +5,7 @@
 
 地震相关：
 > 国家地震科学数据共享中心（国家地震台网中心）[http://data.earthquake.cn/](http://data.earthquake.cn/)
+
 > 中国地震局工程力学研究所（地震时有实时更新） [222.222.119.11/](http://222.222.119.11/)  [www.smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
 
 # 国际开放数据
