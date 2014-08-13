@@ -1,6 +1,11 @@
 # 中国开放数据
 
+国家经济相关
 > 中国国家数据（国家统计局主办，数量丰富/更新度高）  [http://data.stats.gov.cn/](http://data.stats.gov.cn/)
+
+地震相关：
+> 国家地震科学数据共享中心（国家地震台网中心）[http://data.earthquake.cn/](http://data.earthquake.cn/)
+> 中国地震局工程力学研究所（地震时有实时更新） [222.222.119.11/](http://222.222.119.11/)  [www.smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
 
 # 国际开放数据
 
