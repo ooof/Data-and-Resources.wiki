@@ -11,10 +11,16 @@
 
 > 中国地震局工程力学研究所（地震时有实时更新） [222.222.119.11](http://222.222.119.11/) ， [smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
 
+> 香港大学新闻及传媒研究中心 [2012 年采集的微博数据](http://147.8.142.179/datazip/)
+
 ***
 
 # 国际开放数据
 
+> [世界银行开发数据]（http://data.worldbank.org.cn/）
+
 ***
 
 # 可视化工具
+
+> 现代网页编辑工具 [Bootstrap](http://getbootstrap.com/2.3.2/)
