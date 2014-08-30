@@ -23,4 +23,4 @@
 
 # 可视化工具
 
-> 现代网页编辑工具 [Bootstrap](http://getbootstrap.com/2.3.2/)
+> 现代网页编辑工具 [Bootstrap](http://getbootstrap.com/)
