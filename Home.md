@@ -17,7 +17,7 @@
 
 # 国际开放数据
 
-> [世界银行开发数据]（http://data.worldbank.org.cn/）
+> [世界银行开放数据](http://data.worldbank.org.cn/)
 
 ***
 
