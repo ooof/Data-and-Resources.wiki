@@ -25,4 +25,8 @@
 
 # 可视化工具
 
-> 现代网页编辑工具 [Bootstrap](http://getbootstrap.com/)
+> 网页前端现代化工具 [Bootstrap](http://getbootstrap.com/)
+
+> [ECharts 在线数据图表](http://echarts.baidu.com/)
+
+> [Gephi 复杂网络可视化](https://gephi.github.io/)
