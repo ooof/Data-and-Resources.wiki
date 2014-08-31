@@ -29,6 +29,13 @@
 
 ***
 
+# 开放数据获取工具
+
+> [Twitter](https://analytics.twitter.com)
+
+
+***
+
 # 可视化工具
 
 > 网页前端现代化工具 [Bootstrap](http://getbootstrap.com/)
@@ -42,12 +49,15 @@
 > [分享图片](drp.io)  
 
 
-# 其它
 
-> [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
 
 # 数据库
 
 > [免费数据库](http://www.db4free.net/)
 
 > [数据库管理工具navicat](http://www.navicat.com/cht/)
+
+
+# 其它
+
+> [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
