@@ -35,6 +35,8 @@
 
 > [Twitter 个人数据](https://analytics.twitter.com)
 
+> 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
+
 
 ***
 
