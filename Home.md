@@ -39,7 +39,7 @@
 
 > [Google公开数据](http://www.google.com/publicdata/) 
 
-> 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo) ， [爬萌](http://cnpameng.com/) / [了解爬萌](http://v.youku.com/v_show/id_XNDg2Mzg4NTA0.html)
+> 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo) ， [爬萌](http://cnpameng.com/) / ([了解爬萌](http://v.youku.com/v_show/id_XNDg2Mzg4NTA0.html))
 
 
 ***
