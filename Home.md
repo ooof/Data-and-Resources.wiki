@@ -37,6 +37,8 @@
 
 > 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
+> [Google公开数据](http://www.google.com/publicdata/) 
+
 
 ***
 
