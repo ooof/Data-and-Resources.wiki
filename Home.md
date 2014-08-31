@@ -46,7 +46,7 @@
 
 > [在线可视化工具](https://plot.ly)   
 
-> [分享图片](drp.io)  
+> [快速分享图片](http://drp.io)  
 
 
 
@@ -55,7 +55,7 @@
 
 > [免费数据库](http://www.db4free.net/)
 
-> [数据库管理工具navicat](http://www.navicat.com/cht/)
+> [数据库管理工具 Navicat](http://www.navicat.com/cht/)
 
 
 # 其它
