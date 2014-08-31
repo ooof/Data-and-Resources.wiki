@@ -5,6 +5,8 @@
 ### 国家经济相关
 > 中国国家数据（国家统计局主办，数量丰富/更新度高）  [http://data.stats.gov.cn/](http://data.stats.gov.cn/)
 
+> [图说海南](http://data.nanhai.gov.cn/cms/sites/sjzy/index.jsp)
+
 ### 综合数据
 > 数据堂 [http://www.datatang.com/](http://www.datatang.com/)
 
@@ -21,6 +23,10 @@
 
 > [世界银行开放数据](http://data.worldbank.org.cn/)
 
+> [data.dov](data.dov)
+
+> [data.gov.uk](data.gov.uk)
+
 ***
 
 # 可视化工具
@@ -30,3 +36,18 @@
 > [ECharts 在线数据图表](http://echarts.baidu.com/)
 
 > [Gephi 复杂网络可视化](https://gephi.github.io/)
+
+> [在线可视化工具](https://plot.ly)   
+
+> [分享图片](drp.io)  
+
+
+# 其它
+
+> [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
+
+# 数据库
+
+> [免费数据库](http://www.db4free.net/)
+
+> [数据库管理工具navicat](http://www.navicat.com/cht/)
