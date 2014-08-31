@@ -31,7 +31,7 @@
 
 # 开放数据获取工具
 
-> [Twitter](https://analytics.twitter.com)
+> [Twitter 个人数据](https://analytics.twitter.com)
 
 
 ***
