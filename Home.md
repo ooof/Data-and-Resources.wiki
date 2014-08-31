@@ -46,7 +46,7 @@
 
 > [Gephi 复杂网络可视化](https://gephi.github.io/)
 
-> [在线可视化工具](https://plot.ly)   
+> [在线 Plot](https://plot.ly)  |  [Originlab](http://www.originlab.com/)
 
 > [快速分享图片](http://drp.io)  
 
