@@ -62,6 +62,14 @@
 > [数据库管理工具 Navicat](http://www.navicat.com/cht/)
 
 
+# 人
+
+> 财新可视化成员：[任远](yuanren.cc)
+
+> 故事可视化：[西乔](http://blog.xiqiao.info/)
+
+> 可视化在新闻中：[数据新闻](http://djchina.org/)
+
 # 其它
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
