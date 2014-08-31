@@ -39,6 +39,8 @@
 
 > [Google公开数据](http://www.google.com/publicdata/) 
 
+> 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo)  [爬萌](http://cnpameng.com/)
+
 
 ***
 
