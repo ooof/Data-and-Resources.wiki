@@ -33,7 +33,7 @@
 
 # 开放数据获取工具
 
-> [Twitter 个人数据](https://analytics.twitter.com)
+> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/)
 
 > 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
