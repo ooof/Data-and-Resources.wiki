@@ -33,7 +33,7 @@
 
 # 开放数据获取工具
 
-> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/)
+> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) , [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) 
 
 > 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
@@ -50,7 +50,7 @@
 
 > [ECharts 在线数据图表](http://echarts.baidu.com/)
 
-> [Gephi 复杂网络可视化](https://gephi.github.io/)
+> [Gephi 复杂网络可视化](https://gephi.github.io/) ，[国外研究](http://blog.ouseful.info/?s=gephi)
 
 > [在线 Plot](https://plot.ly)  |  [Originlab](http://www.originlab.com/)
 
