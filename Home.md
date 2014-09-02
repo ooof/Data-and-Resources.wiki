@@ -5,12 +5,29 @@
 ### 国家经济相关
 > 中国国家数据（国家统计局主办，数量丰富/更新度高）  [http://data.stats.gov.cn/](http://data.stats.gov.cn/)
 
+> [北京政务数据](http://www.bjdata.gov.cn/)
+
+> [中国环境保护数据库](http://hbk.cei.gov.cn/)
+
+> [中国环保网址](http://www.xmems.org.cn/links/lxjk/)
+
+> [世界银行网站关于中国的数据](http://data.worldbank.org.cn/country/china)
+
+
 > [图说海南](http://data.nanhai.gov.cn/cms/sites/sjzy/index.jsp)
 
 ### 综合数据
 > 数据堂 [http://www.datatang.com/](http://www.datatang.com/)
 
+> [城市数据派](http://www.udparty.com/news.php?act=list&id=61)
+
+> [中国城市级别数据开放性普查](http://cn-city.census.okfn.org)
+
+> [数据新闻整理的开放数据源](http://djchina.org/2013/11/24/open-data-source/)
+
+
 ### 地震相关：
+
 > 国家地震科学数据共享中心（国家地震台网中心）[http://data.earthquake.cn/](http://data.earthquake.cn/)
 
 > 中国地震局工程力学研究所（地震时有实时更新） [222.222.119.11](http://222.222.119.11/) ， [smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
@@ -29,6 +46,14 @@
 
 > [全球金融诚信组织](http://www.gfintegrity.org/)
 
+> 维基百科数据：[数据库](http://dumps.wikimedia.org/zhwiki/latest/) ， [维基百科(wikipedia)数据下载(含地理数据)](http://rovertang.com/archives/222)
+
+> [世界政府开放数据状况](http://theodi.github.io/open-data-barometer-viz/)
+
+> [2013全球政府数据普查](https://index.okfn.org/country)
+
+
+
 ***
 
 # 开放数据获取工具
@@ -40,6 +65,8 @@
 > [Google公开数据](http://www.google.com/publicdata/) 
 
 > 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo) ， [爬萌](http://cnpameng.com/) ([了解爬萌](http://v.youku.com/v_show/id_XNDg2Mzg4NTA0.html))
+
+> 网页数据采集工具：[kimonolabs](https://www.kimonolabs.com/)
 
 
 ***
