@@ -3,7 +3,7 @@
 # 中国开放数据
 
 ### 国家经济相关
-> 中国国家数据（国家统计局主办，数量丰富/更新度高）  [http://data.stats.gov.cn/](http://data.stats.gov.cn/)
+> 中国国家数据 [http://data.stats.gov.cn/](http://data.stats.gov.cn/)  //（国家统计局主办，数量丰富/更新度高） 
 
 > [北京政务数据](http://www.bjdata.gov.cn/)
 
