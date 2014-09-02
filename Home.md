@@ -13,6 +13,8 @@
 
 > [世界银行网站关于中国的数据](http://data.worldbank.org.cn/country/china)
 
+> 香港大学新闻及传媒研究中心 [2012 年采集的微博数据](http://147.8.142.179/datazip/)
+
 
 > [图说海南](http://data.nanhai.gov.cn/cms/sites/sjzy/index.jsp)
 
@@ -31,8 +33,6 @@
 > 国家地震科学数据共享中心（国家地震台网中心）[http://data.earthquake.cn/](http://data.earthquake.cn/)
 
 > 中国地震局工程力学研究所（地震时有实时更新） [222.222.119.11](http://222.222.119.11/) ， [smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
-
-> 香港大学新闻及传媒研究中心 [2012 年采集的微博数据](http://147.8.142.179/datazip/)
 
 ***
 
