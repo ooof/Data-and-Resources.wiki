@@ -3,7 +3,8 @@
 # 中国开放数据
 
 ### 国家经济相关
-> 中国国家数据 [http://data.stats.gov.cn/](http://data.stats.gov.cn/)  //（国家统计局主办，数量丰富/更新度高） 
+
+> 中国国家数据 [http://data.stats.gov.cn/](http://data.stats.gov.cn/)  
 
 > [北京政务数据](http://www.bjdata.gov.cn/)
 
@@ -14,7 +15,6 @@
 > [世界银行网站关于中国的数据](http://data.worldbank.org.cn/country/china)
 
 > 香港大学新闻及传媒研究中心 [2012 年采集的微博数据](http://147.8.142.179/datazip/)
-
 
 > [图说海南](http://data.nanhai.gov.cn/cms/sites/sjzy/index.jsp)
 
@@ -59,7 +59,7 @@
 
 # 开放数据获取工具
 
-> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) ， [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) ，[http://mashe.hawksey.info/](http://mashe.hawksey.info/2013/02/twitter-archive-tagsv5/)
+> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) ， [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) ，[hawksey.info/](http://mashe.hawksey.info/2013/02/twitter-archive-tagsv5/)
 
 > Facebook：[Netvizz](https://tools.digitalmethods.net/netvizz/facebook/netvizz/)
 
@@ -72,7 +72,6 @@
 > 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo) ， [爬萌](http://cnpameng.com/) ([了解爬萌](http://v.youku.com/v_show/id_XNDg2Mzg4NTA0.html))
 
 > 网页数据采集工具：[kimonolabs](https://www.kimonolabs.com/)
-
 
 ***
 
