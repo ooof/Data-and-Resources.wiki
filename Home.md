@@ -19,6 +19,7 @@
 > [图说海南](http://data.nanhai.gov.cn/cms/sites/sjzy/index.jsp)
 
 ### 综合数据
+
 > 数据堂 [http://www.datatang.com/](http://www.datatang.com/)
 
 > [城市数据派](http://www.udparty.com/news.php?act=list&id=61)
@@ -66,7 +67,7 @@
 
 > 这个是被开放的：[QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
-> [Google公开数据](http://www.google.com/publicdata/) 
+> [Google 公开数据](http://www.google.com/publicdata/) 
 
 > 微博数据采集工具：[Pyweibo](https://github.com/sharismlab/Pyweibo) ， [爬萌](http://cnpameng.com/) ([了解爬萌](http://v.youku.com/v_show/id_XNDg2Mzg4NTA0.html))
 
