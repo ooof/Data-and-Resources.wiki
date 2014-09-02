@@ -62,7 +62,7 @@
 
 > Facebook：[Netvizz](https://tools.digitalmethods.net/netvizz/facebook/netvizz/)
 
-> [digitalmethods.net](https://wiki.digitalmethods.net/Dmi/ToolDatabase)
+> 工具集：[digitalmethods.net](https://wiki.digitalmethods.net/Dmi/ToolDatabase)
 
 > 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
@@ -86,6 +86,10 @@
 > [在线 Plot](https://plot.ly)  |  [Originlab](http://www.originlab.com/)
 
 > [快速分享图片](http://drp.io)  
+
+> [Qlink 创建于瑞典](http://www.qlik.com/cn)
+
+> [Tableau](http://www.tableausoftware.com/zh-cn)
 
 
 
