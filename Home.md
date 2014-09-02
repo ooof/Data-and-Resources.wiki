@@ -60,6 +60,8 @@
 
 > Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) ， [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) ，[http://mashe.hawksey.info/](http://mashe.hawksey.info/2013/02/twitter-archive-tagsv5/)
 
+> Facebook：[Netvizz](https://tools.digitalmethods.net/netvizz/facebook/netvizz/)
+
 > 这个是被开放的 [QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
 > [Google公开数据](http://www.google.com/publicdata/) 
