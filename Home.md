@@ -94,7 +94,7 @@
 
 # 呈现工具
 
-> [微软 openseadragon](http://openseadragon.github.io/)
+> 微软：[OpenSeadragon](http://openseadragon.github.io/) ，生成碎图片[Deep Zoom Composer](http://www.microsoft.com/en-us/download/details.aspx?id=24819)
 
 
 # 数据库
