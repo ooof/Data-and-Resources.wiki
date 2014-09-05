@@ -12,6 +12,14 @@
 
 > [上海政府数据服务网](http://www.datashanghai.gov.cn/)
 
+> [北京统计信息网](http://www.bjstats.gov.cn/)
+
+> [北京市宏观经济与社会发展基础数据库](http://www.bjhgk.gov.cn)
+
+> [山西统计信息网](http://www.stats-sx.gov.cn/)
+
+> [临汾统计信息网](http://www.lf-stats.gov.cn/)
+
 > [中国环境保护数据库](http://hbk.cei.gov.cn/)
 
 > [中国环保网址](http://www.xmems.org.cn/links/lxjk/)
