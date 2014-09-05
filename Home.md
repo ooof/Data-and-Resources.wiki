@@ -8,6 +8,10 @@
 
 > [北京政务数据](http://www.bjdata.gov.cn/)
 
+> [上海统计局数据发布](http://www.stats-sh.gov.cn/data/release.xhtml)
+
+> [上海政府数据服务网](http://www.datashanghai.gov.cn/)
+
 > [中国环境保护数据库](http://hbk.cei.gov.cn/)
 
 > [中国环保网址](http://www.xmems.org.cn/links/lxjk/)
