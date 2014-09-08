@@ -40,6 +40,8 @@
 
 > [数据新闻整理的开放数据源](http://djchina.org/2013/11/24/open-data-source/)
 
+> [中国气象科学数据共享网](http://cdc.cma.gov.cn/)
+
 
 ### 地震相关：
 
