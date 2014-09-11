@@ -53,6 +53,8 @@
 
 # 国际开放数据
 
+> [国外开放数据集](http://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public)
+
 > [世界银行开放数据](http://data.worldbank.org.cn/)
 
 > [data.dov](data.dov)
