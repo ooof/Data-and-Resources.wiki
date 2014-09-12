@@ -130,6 +130,8 @@
 
 > 可视化在新闻中：[数据新闻](http://djchina.org/)
 
+> [Gephi微信群用户目录](https://github.com/ooof/Data-and-Resources/wiki/Gephi-%E5%BE%AE%E4%BF%A1%E7%BE%A4%E7%94%A8%E6%88%B7%E7%9B%AE%E5%BD%95)
+
 # 其它
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
