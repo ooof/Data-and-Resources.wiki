@@ -134,6 +134,10 @@
 
 > [Gephi微信群用户目录](https://github.com/ooof/Data-and-Resources/wiki/Gephi-WeiXIn-Group)
 
+# 开放数据说
+
+> [高丰:为什么说中国还没有开放数据]（http://www.jianshu.com/p/cf628dc222e7）
+
 # 其它
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
