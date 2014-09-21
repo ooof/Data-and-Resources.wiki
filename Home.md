@@ -81,6 +81,8 @@
 
 > 工具集：[digitalmethods.net](https://wiki.digitalmethods.net/Dmi/ToolDatabase)
 
+> [开放数据工具](http://opendata-tools.org/),包括数据与可视化
+
 > 这个是被开放的：[QQ好友及群关系数据](https://qqgroup.insight-labs.org/search.html)
 
 > [Google 公开数据](http://www.google.com/publicdata/) 
@@ -110,6 +112,8 @@
 > [GraphInsight](http://www.graphinsight.com/)
 
 > [板块图工具](http://www.treemap.com/)
+
+> [可视化工具]（http://lumify.io）
 
 
 # 呈现工具
