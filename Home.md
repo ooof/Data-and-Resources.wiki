@@ -107,13 +107,15 @@
 
 > [Qlink 创建于瑞典](http://www.qlik.com/cn)
 
-> [Tableau](http://www.tableausoftware.com/zh-cn)
-
 > [GraphInsight](http://www.graphinsight.com/)
 
 > [板块图工具](http://www.treemap.com/)
 
-> [可视化工具]（http://lumify.io）
+> [可视化工具](http://lumify.io)
+
+> 商业工具 [思迈特smartbi](http://www.smartbi.com.cn/)
+
+> 商业工具[Tableau](http://www.tableausoftware.com/zh-cn)
 
 
 # 呈现工具
