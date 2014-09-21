@@ -140,7 +140,7 @@
 
 # 开放数据说
 
-> [高丰:为什么说中国还没有开放数据]（http://www.jianshu.com/p/cf628dc222e7）
+> [高丰:为什么说中国还没有开放数据](http://www.jianshu.com/p/cf628dc222e7)
 
 # 其它
 
