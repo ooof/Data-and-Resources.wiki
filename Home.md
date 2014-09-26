@@ -157,4 +157,6 @@
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
 
+> [快速Blog 到 Github](http://jekyllbootstrap.com/)
+
 > [分享网页的工具](https://www.shareaholic.com)
