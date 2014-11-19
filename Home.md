@@ -130,6 +130,12 @@
 
 > [http://graphcommons.org/](http://graphcommons.org/)
 
+> [综合资源](http://jquery-plugins.net/)
+
+> [c3js.org](http://c3js.org/)
+
+> [D3时间线](https://github.com/jiahuang/d3-timeline)
+
 
 
 
