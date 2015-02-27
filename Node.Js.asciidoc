@@ -1,9 +1,22 @@
- Error: Redis connection to xxx.xxx.xx.xxx:6379 failed - connect ETIMEDOUT
+27/2 14:52 [9519] - info: Time: Fri Feb 27 2015 14:52:14 GMT+0000 (UTC)
+27/2 14:52 [9519] - info: Initializing NodeBB v0.6.1-dev
+27/2 14:52 [9519] - verbose: * using configuration stored in: /home/rsa-key-20150224/nodebb/conf                       ig.json
+27/2 14:52 [9519] - verbose: * using redis store at 127.0.0.0:6379
+27/2 14:52 [9519] - verbose: * using themes stored in: /home/rsa-key-20150224/nodebb/node_module                       s
+27/2 14:52 [9519] - error: Error: Redis connection to 127.0.0.0:6379 failed - connect ENETUNREAC                       H
     at RedisClient.on_error (/home/rsa-key-20150224/nodebb/node_modules/redis/index.js:185:24)
     at Socket.<anonymous> (/home/rsa-key-20150224/nodebb/node_modules/redis/index.js:95:14)
     at Socket.emit (events.js:95:17)
     at net.js:441:14
     at process._tickCallback (node.js:442:13)
+    at Function.Module.runMain (module.js:499:11)
+    at startup (node.js:119:16)
+    at node.js:929:3
+27/2 14:52 [9523] - info: NodeBB v0.6.1-dev Copyright (C) 2013-2014 NodeBB Inc.
+27/2 14:52 [9523] - info: This program comes with ABSOLUTELY NO WARRANTY.
+27/2 14:52 [9523] - info: This is free software, and you are welcome to redistribute it under ce                       rtain conditions.
+27/2 14:52 [9523] - info:
+
 
 
 =================================================
