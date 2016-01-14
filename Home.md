@@ -42,6 +42,8 @@
 
 > [中国气象科学数据共享网](http://cdc.cma.gov.cn/)
 
+> [中国历史人物数据](http://isites.harvard.edu/icb/icb.do?keyword=k35201&tabgroupid=icb.tabgroup144475)
+
 
 ### 地震相关：
 
