@@ -1,14 +1,14 @@
 presets  预设
 ---
-fancy(light background) 花式（背景光）
-fancy(dark background) 花式（深色背景）
+fancy(light background) 花式（背景光）//荧光的感觉
+fancy(dark background) 花式（深色背景） //厚重的案
 ---
-shades 色调
-tarnish 玷污
-pastel 柔和
-pimp 拉皮条
-intense 激烈
-fluo 荧光的
+shades 色调  //深暗浅暗相间
+tarnish 玷污   //上面差不多
+pastel 柔和   //很萌的感觉
+pimp 拉皮条  //较亮的
+intense 激烈  //较亮
+fluo 荧光的  //荧色多
 ---
 red roses 红玫瑰
 ochre sand 赭石砂
