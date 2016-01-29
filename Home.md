@@ -173,6 +173,10 @@
 
 > [高丰:为什么说中国还没有开放数据](http://www.jianshu.com/p/cf628dc222e7)
 
+# 配色
+
+> [支持上百颜色的配色](http://tools.medialab.sciences-po.fr/iwanthue/)
+
 # 其它
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
