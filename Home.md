@@ -103,6 +103,8 @@
 
 > 新的在线可视化工具 [yhathq](https://yhathq.com)
 
+> 支持导入 Gexf 格式的在线网络化工具，可以输出 [manylines](http://tools.medialab.sciences-po.fr/manylines/)
+
 > 网页前端现代化工具 [Bootstrap](http://getbootstrap.com/)
 
 > [ECharts 在线数据图表](http://echarts.baidu.com/)
