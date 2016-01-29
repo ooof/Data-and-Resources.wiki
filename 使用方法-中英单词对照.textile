@@ -1,21 +1,21 @@
 presets  预设
-
+---
 fancy(light background) 花式（背景光）
 fancy(dark background) 花式（深色背景）
-
+---
 shades 色调
 tarnish 玷污
 pastel 柔和
 pimp 拉皮条
 intense 激烈
 fluo 荧光的
-
+---
 red roses 红玫瑰
 ochre sand 赭石砂
 Green mint 薄荷绿
 ice cube 冰块
 Blue ocean蓝海
 purple wine 紫酒
-
+---
 soft (k-means) 软（k均值）
 hard (force vector) 硬（力矢量）
