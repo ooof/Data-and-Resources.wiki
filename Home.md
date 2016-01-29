@@ -175,7 +175,7 @@
 
 # 配色
 
-> [支持上百颜色的配色](http://tools.medialab.sciences-po.fr/iwanthue/)
+> [支持上百颜色的配色](http://tools.medialab.sciences-po.fr/iwanthue/) [[使用方法]]
 
 # 其它
 
