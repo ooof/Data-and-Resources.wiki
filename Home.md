@@ -77,7 +77,7 @@
 
 # 开放数据获取工具
 
-> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) ， [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) ，[hawksey.info/](http://mashe.hawksey.info/2013/02/twitter-archive-tagsv5/)
+> Twitter ： [Twitter 官方个人数据](https://analytics.twitter.com) ， [twitual](http://twitual.com/) ， [Gabe Sawhney](http://gabesawhney.com/visualizing-twitter-clusters-with-gephi-walkthrough/) ，[hawksey.info/](http://mashe.hawksey.info/2013/02/twitter-archive-tagsv5/)  ，[强大的推特数据采集-收费]（http://www.twitonomy.com/）
 
 > Facebook：[Netvizz](https://tools.digitalmethods.net/netvizz/facebook/netvizz/)
 
