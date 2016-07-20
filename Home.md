@@ -177,6 +177,10 @@
 
 > [支持上百颜色的配色](http://tools.medialab.sciences-po.fr/iwanthue/) [[使用方法-中英单词对照]]
 
+# 应用
+
+> [用网络分析的方法研究疾病与药物的关系](http://www.cjcmm.com.cn/cjcmm/ch/reader/create_pdf.aspx?file_no=20130532&flag=&journal_id=cjcmm&year_id=2013)
+
 # 其它
 
 > [Git 教程](http://rogerdudler.github.io/git-guide/index.zh.html)
