@@ -129,6 +129,8 @@
 
 > [可视化展示](http://teaching.burak-arikan.com/creative-networking/)
 
+> [NVIVO11](http://www.qsrinternational.com/nvivo-chinese)，[NVIVO10 中文PDF介绍](http://download.qsrinternational.com/Resource/NVivo10/NVivo-10-Features-list-Chinese.pdf)
+
 
 # 在线可视化工具
 
