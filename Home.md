@@ -97,6 +97,14 @@
 
 > [http://today.code4.hk/](http://today.code4.hk/)
 
+> [通过Excel Nodexl插件获取推特数据](http://social-dynamics.org/twitter-network-data/)
+
+> [通过谷歌表格插件获取推特数据](https://mashe.hawksey.info/2011/03/export-twitter-followers/)
+
+
+
+
+
 ***
 
 # 可视化工具
