@@ -1,3 +1,6 @@
+> 已经在 Google Groups 创建 “ Gephi中文教程邮件群组 ” ，地址：https://groups.google.com/forum/#!forum/gephi_china ，欢迎 Gephi 爱好者访问加入。
+
+
 进群请先加 digitip 为微信好友。
 
 @楚國書生Wilde  在上海， 电信营运商，以后搞通信网络那块
