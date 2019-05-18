@@ -6,6 +6,8 @@
 
 > 中国国家数据 [http://data.stats.gov.cn/](http://data.stats.gov.cn/)  
 
+> 国家统计局(http://www.stats.gov.cn/)
+
 > [北京政务数据](http://www.bjdata.gov.cn/)
 
 > [上海统计局数据发布](http://www.stats-sh.gov.cn/data/release.xhtml)
@@ -15,6 +17,8 @@
 > [北京统计信息网](http://www.bjstats.gov.cn/)
 
 > [北京市宏观经济与社会发展基础数据库](http://www.bjhgk.gov.cn)
+
+> [深圳市政府数据开放平台](https://opendata.sz.gov.cn/)
 
 > [山西统计信息网](http://www.stats-sx.gov.cn/)
 
@@ -50,6 +54,14 @@
 > [国家地震科学数据共享中心（国家地震台网中心）](http://data.earthquake.cn/)
 
 > [中国地震局工程力学研究所（地震时有实时更新）](http://222.222.119.11/) ， [smsd-iem.net.cn](http://www.smsd-iem.net.cn/)
+
+### 数据集市：
+
+> [天元数据](https://tdata.cn/)
+> [最全的中国开放数据(open data)及政府数据开放平台汇总](http://www.tanmer.com/blog/451)
+> [数据分析网](https://www.afenxi.com/)
+> [开放数据中心委员会](http://www.opendatacenter.cn)
+
 
 ***
 
